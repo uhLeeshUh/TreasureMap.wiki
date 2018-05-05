@@ -4,7 +4,7 @@ Welcome to the TreasureMap wiki!
 
 [TreasureMap live](not live yet)
 
-* MVP List
+
 * Component Hierarchy with Wireframes
 * Sample Redux State
 * Routes
