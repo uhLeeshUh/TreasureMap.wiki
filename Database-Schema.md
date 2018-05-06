@@ -81,5 +81,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on `[:article_id, :user_id]`
+* index on `user_id`
 * `article_id` points to `articles` table
 * `user_id` points to `users` table
