@@ -23,8 +23,8 @@
 | title | string | not null |
 | description | string | not null |
 | body | text | not null |
-| latitude | float | not null |
-| longitude | float | not null |
+| lat | float | not null |
+| lng | float | not null |
 | author_id | integer | not null, foreign key, indexed |
 | city_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
