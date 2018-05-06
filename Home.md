@@ -8,4 +8,4 @@ Welcome to the TreasureMap wiki!
 * [Wireframes and Component Hierarchy](https://github.com/AliciaUnderhill/TreasureMap/wiki/Component-Hierarchy-with-Wireframes)
 * Sample Redux State
 * Routes
-* Schema
+* [Database Schema](https://github.com/AliciaUnderhill/TreasureMap/wiki/Database-Schema)
