@@ -68,4 +68,18 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on `article_id`
+* `article_id` points to `articles` table
 * index on `[:article_id, :primary_image]`
+
+## `article_edits`
+
+|column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| article_id | integer | not null, foreign key, indexed |
+| user_id | integer | not null, foreign key, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* index on `[:article_id, :user_id]`
+* `article_id` points to `articles` table
+* `user_id` points to `users` table
