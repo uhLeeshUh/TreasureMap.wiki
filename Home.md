@@ -5,7 +5,7 @@ Welcome to the TreasureMap wiki!
 [TreasureMap live](not live yet)
 
 * [MVP List](https://github.com/AliciaUnderhill/TreasureMap/wiki/MVP-List)
-* Component Hierarchy with Wireframes
+* [Wireframes and Component Hierarchy](https://github.com/AliciaUnderhill/TreasureMap/wiki/Component-Hierarchy-with-Wireframes)
 * Sample Redux State
 * Routes
 * Schema
