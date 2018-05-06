@@ -27,3 +27,14 @@
 * `GET /api/countries/:id` - return specific country info
 * `GET /api/countries` - return all country names to show on homepage in Atlas dropdown, limit 8
 
+## Frontend Routes
+* `/` - homepage
+* `/login` - sign in form
+* `/signup` - sign up form
+* `/all_destinations` - country & city index page
+* `/cities/:cityId` - city article index page
+* `/countries/:countryId` - country article index page
+* `/articles/:articleId` - article show page
+* `/articles/new` - new article form
+* `/articles/:articleId/edit` - edit article form
+
