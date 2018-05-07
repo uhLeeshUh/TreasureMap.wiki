@@ -86,6 +86,7 @@
       * `CountriesIndex`, reused from Map Dropdown (`props`: `countries`, `cities`)
          * `CountriesIndexItem`, reused from Map Dropdown (`props`: `countries[:id]`)
             * `CitiesIndexItem`, reused from Map Dropdown (`props`: `cities[:id]`, pulled from `countries[:id].city_ids`)
+**Note:** only difference between `DestinationsContainer` here and `MapContainer` in Map Dropdown is that `DestinationsContainer` does not limit the number of `countries` and `cities` results passed to `Map` in `mapStateToProps`
 
 ![destinations_index](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/destinations_index.png)
 
