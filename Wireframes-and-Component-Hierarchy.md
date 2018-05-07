@@ -16,17 +16,32 @@
 
 ## NavBar: The Map
 * Associated Redux State: `countries`, `cities`
-* Components: `MapContainer` + `Map`
-   * `MapIndex` (`props`: top 8 most popular `countries` by article count, top 24 `cities`, filtered by json view)
-      * `CountriesIndex` (`props`: `countries`)
-         * `CountriesIndexItem` (`props`: `countries[:id]`)
-      * `CitiesIndex` 
-         * `CitiesIndexItem`
+* Components: 
+   * `MapContainer` & `Map`
+      * `MapIndex` (`props`: `countries`, `cities`)
+         * `CountriesIndex` (`props`: `countries`, limit of 8 passed to `CountriesIndexItem`)
+            * `CountriesIndexItem` (`props`: `countries[:id]`)
+         * `CitiesIndex` (`props`: `cities`, limit of 24 passed to `CitiesIndexItem`)
+            * `CitiesIndexItem` (`props`: `cities[:id]`)
 
+![the_treasure_map](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/the_map.png)
 
-## NavBar: Session Info
+## NavBar: User Dropdown
+* Associated Redux State: `session`, `users`
+* Components: 
+   * `SessionDropdownContainer` & `SessionDropdown`
+      * `SessionDropdownItem` (`props`: `session[:id]`, `users[:id]`)
 
-## NavBar: Search
+![session_dropdown](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/session_dropdown.png)
+
+## NavBar: Search Dropdown
+* Associated Redux State: `countries`, `cities`, & `articles`
+* Components:
+   * `SearchContainer` & `Search`
+      * `SearchIndex` (`props`: `countries`, `cities`, & `articles`)
+         * `SearchIndexItem` (`props`: either `countries[:id]`, `cities[:id]`, or `articles[:id]`)
+
+![search_dropdown](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/search_dropdown.png)
 
 ## Login/Signup
 
