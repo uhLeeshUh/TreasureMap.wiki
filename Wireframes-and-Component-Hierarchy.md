@@ -2,8 +2,10 @@
 * Root
    * App
       * NavBar
-      * MainPage (**Note:** all routed components render here)
+      * MainPage 
       * Footer
+
+**Note:** NavBar and Footer appear on every page, while all routed components render in MainPage area
 
 # Wireframe Views
 **Note:** General notes are in blue text and React components are in purple
@@ -13,6 +15,7 @@
 ![Homepage](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/homepage.png)
 
 ## NavBar: The Map
+* 
 
 ## NavBar: Session Info
 
