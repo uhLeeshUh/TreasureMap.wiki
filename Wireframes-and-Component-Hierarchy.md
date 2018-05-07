@@ -9,6 +9,7 @@
 
 ## Home
 * Frontend route: `/#/`
+![Homepage](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/homepage.png)
 
 ## NavBar: The Map
 
