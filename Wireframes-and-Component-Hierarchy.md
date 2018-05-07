@@ -14,7 +14,7 @@
 * Frontend route: `/#/`
 ![Homepage](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/homepage.png)
 
-## NavBar: The Map
+## NavBar: Map Dropdown
 * Associated Redux State: `countries`, `cities`
 * Components: 
    * `MapContainer` & `Map`
@@ -26,6 +26,17 @@
 
 ![the_treasure_map](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/the_map.png)
 
+## NavBar: Search Dropdown
+* Associated Redux State: `countries`, `cities`, & `articles`
+* Components:
+   * `SearchContainer` & `Search`
+      * `SearchIndex` (`props`: `countries`, `cities`, & `articles`)
+         * `SearchIndexItem` (`props`: either `countries[:id]`, `cities[:id]`, or `articles[:id]`)
+
+**Note:** changed article "title" to article "name" so that all results can appear under key `name` in `SearchIndexItem`
+
+![search_dropdown](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/search_dropdown.png)
+
 ## NavBar: User Dropdown
 * Associated Redux State: `session`, `users`
 * Components: 
@@ -34,62 +45,72 @@
 
 ![session_dropdown](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/session_dropdown.png)
 
-## NavBar: Search Dropdown
-* Associated Redux State: `countries`, `cities`, & `articles`
+## Signup/Login Forms
+* Frontend Routes: `/#/signup` or `/#/login`
+* Associated Redux State: `session`, `users`, & `errors.login`
 * Components:
-   * `SearchContainer` & `Search`
-      * `SearchIndex` (`props`: `countries`, `cities`, & `articles`)
-         * `SearchIndexItem` (`props`: either `countries[:id]`, `cities[:id]`, or `articles[:id]`)
+   * `SignupUserContainer` & `SignupUser` or `LoginUserContainer` & `LoginUser` 
+      * `SessionForm`, reused for signup/login (`props`: generalized `action` dispatch thunk callback to either signup or login user)
 
-![search_dropdown](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/search_dropdown.png)
+### Signup:
+![signup](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signup.png)
 
-## Login/Signup
+### Login:
+![signin](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signin.png)
 
 ## Add/Edit Article
+* Frontend Routes: `/#/articles/new` or `/articles/:articleId/edit`
+* Associated Redux State: `articles`, `images`, `session[:id]`, `errors.ArticleForm`
+* Components:
+   * `CreateArticleContainer` & `CreateArticle` or `EditArticleContainer` & `EditArticle`
+      * `ArticleForm`, reused for add/edit (`props`: `articles[:id]`, `images` in `article[:id].image_ids`, `users[sessions[:id]]`, generalized `action` dispatch thunk callback to either add or edit article)
+
+### Add Article Form:
+
+![add_article_form](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/add_article_form.png)
+
+### Edit Article Form:
+
+![edit_article_form](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/edit_article_form.png)
 
 ## Destinations Show Page
+* Frontend Route: `/#/all_destinations`
+* Associated Redux State: `countries`, `cities`
+* Components:
+   * `DestinationsContainer` & `Destinations`
+      * `CountriesIndex` (`props`: `countries`, `cities`)
+         * `CountriesIndexItem` (`props`: `countries[:id]`)
+            * `CitiesIndexItem`, reused from Map Dropdown (`props`: `cities[:id]`, pulled from `countries[:id].city_ids`)
+
+![destinations_index](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/destinations_index.png)
 
 ## Article Show Page
+* Frontend Route: `/#/articles/:id`
+* Associated Redux State: `articles`, `images`, `users`
+* Components: 
+   * `ArticleContainer` & `Article` (`props`: `articles[:id]`, `images` in `article[:id].image_ids`, & `users[articles[:id].author_id]` for author + `users` in `articles[:id].editing_user_ids` for editors)
+      * `GoogleMaps` (`props`: `articles[:id].lat`, `articles[:id].lng`)
 
-## City Show Page
+![article_show_page](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/article_show.png)
 
 ## Country Show Page
+* Frontend Route: `/#/countries:id`
+* Associated Redux State: `countries`, `cities, `articles`, `images`
+* Components:
+   * `CountryDetailContainer` & `CountryDetail` (`props`: `countries[:id]` & count of articles in `countries[:id].city_ids` article_ids associations)
+      * `ArticleThumbnailItem` (`props`: `articles[:id]` from associated articles in `countries[:id].city_ids`, `images[:id]` of first image in individual `articles[:id].image_ids` array for primary thumb image)
+      * `GoogleMaps`, reused from Article Show Page (`props`: `lat` and `lng` keys from all articles in `countries[:id].city_ids` article_ids associations)
 
+![country_show_page](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/country_show.png)
 
+## City Show Page
+* Frontend Route: `/#/cities/:id`
+* Associated Redux State: `countries`, `cities, `articles`, `images`
+* Components: 
+   * `CityDetailContainer` & `CityDetail` (`props`: `cities[:id]` & `countries[cities[:id].country_id]`)
+      * `ArticleThumbnailItem`, reused from Country Show Page (`props`: `articles[:id]` from `cities[:id].article_ids`, `images[:id]` of first image in individual `articles[:id].image_ids` array for primary thumb image)
+      * `GoogleMaps`, reused from Article Show Page (`props`: `lat` and `lng` keys from all articles in `cities[:id].article_ids`)
 
+![city_show_page](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/city_show.png)
 
-
-
-## **Homepage:**
-* ArticleContainer
-
-## **City Page:**
-* CityContainer
-* ArticleIndexContainer
-   * Thumbnail (passed props by ArticleIndex)
-
-## **Country Page:**
-* CountryContainer
-* ArticleIndexContainer (reuse from City!)
-   * Thumbnail (passed props by ArticleIndex)
-
-## **Article Page:**
-* ArticleContainer
-   * Photo
-   * Title
-   * Body
-   * (Bonus) Buttons
-      * (Bonus) ButtonItem
-   * (Bonus) Tags
-      * (Bonus) TagItem
-* MapContainer
-
-## **New Article:**
-* ArticleFormContainer
-
-## **New User**
-* NewUserFormContainer
-
-## **Session Page:**
-* SessionFormContainer
 
