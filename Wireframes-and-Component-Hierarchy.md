@@ -50,7 +50,7 @@
 * Associated Redux State: `errors.login`
 * Components:
    * `SignupUserContainer` & `SignupUser` or `LoginUserContainer` & `LoginUser` 
-      * `SessionForm`, reused for signup/login (`props`: generalized `action` dispatch thunk to either signup or login user; local component `state`: `username`, `password` & `image_url`)
+      * `SessionForm`, reused for signup & login (`props`: generalized `action` dispatch thunk to either signup or login user; local component `state`: `username`, `password` & `image_url`)
 
 ### Signup:
 ![signup](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signup.png)
@@ -60,10 +60,10 @@
 
 ## Add/Edit Article
 * Frontend Routes: `/#/articles/new` or `/articles/:id/edit`
-* Associated Redux State: `articles`, `images`, `session[:id]`, `errors.ArticleForm`
+* Associated Redux State: `articles`, `images`, `session`, `users`, `errors.ArticleForm`
 * Components:
    * `CreateArticleContainer` & `CreateArticle` or `EditArticleContainer` & `EditArticle`
-      * `ArticleForm`, reused for add/edit (`props`: `articles[:id]`, `images` in `article[:id].image_ids`, `users[sessions[:id]]`, generalized `action` dispatch thunk callback to either add or edit article)
+      * `ArticleForm`, reused for add & edit (`props`: `articles[:id]`, `images` in `article[:id].image_ids`, `users[sessions[:id]]`, generalized `action` dispatch thunk callback to either add or edit article)
 
 ### Add Article Form:
 
