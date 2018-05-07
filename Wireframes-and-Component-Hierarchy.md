@@ -59,7 +59,7 @@
 ![signin](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signin.png)
 
 ## Add/Edit Article
-* Frontend Routes: `/#/articles/new` or `/articles/:articleId/edit`
+* Frontend Routes: `/#/articles/new` or `/articles/:id/edit`
 * Associated Redux State: `articles`, `images`, `session[:id]`, `errors.ArticleForm`
 * Components:
    * `CreateArticleContainer` & `CreateArticle` or `EditArticleContainer` & `EditArticle`
