@@ -1,14 +1,9 @@
 ## **Functional Component Hierarchy:**
 * Root
-* App
-   * NavBar
-      * SearchContainer
-         * LocationSearchIndex
-         * LocationItemIndex
-      * AtlasDropdownContainer
-         * AtlasDropdownItem
-   * Mainpage
-   * Footer
+   * App
+      * NavBar
+      * MainPage (Note: all components outside of NavBar and Footer rendered here)
+      * Footer
 
 ## **Homepage:**
 * ArticleContainer
