@@ -50,7 +50,9 @@
 * Associated Redux State: `errors.login`
 * Components:
    * `SignupUserContainer` & `SignupUser` or `LoginUserContainer` & `LoginUser` 
-      * `SessionForm`, reused for signup & login (`props`: generalized `action` dispatch thunk to either signup or login user; local component `state`: `username`, `password` & `image_url`)
+      * `SessionForm`, reused for signup & login
+         * `props`: generalized `action` dispatch thunk to either signup or login user
+         * Local component `state`: `username`, `password` & `image_url`
 
 ### Signup:
 ![signup](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signup.png)
@@ -63,7 +65,10 @@
 * Associated Redux State: `articles`, `images`, `session`, `users`, `errors.ArticleForm`
 * Components:
    * `CreateArticleContainer` & `CreateArticle` or `EditArticleContainer` & `EditArticle`
-      * `ArticleForm`, reused for add & edit (`props`: `articles[:id]`, `images` in `article[:id].image_ids`, `users[sessions[:id]]`, generalized `action` dispatch thunk callback to either add or edit article)
+      * `ArticleForm`, reused for add & edit 
+         * `props`: `articles[:id]`, `images` in `article[:id].image_ids`, `users[sessions[:id]]`, generalized `action` dispatch thunk callback to either add or edit article
+         * Local component `state`: `{articles: {name ("title" on user view"), description, location (turned into coordinates), body}, images: {article_id, image_url: [], primary_image: []}}` 
+**Note:** an article can have many images when uploaded, so `this.state.images` will push into an array for `image_url` and `primary_image` boolean; submit event handler will iterate through arrays to parse individual image objects before sending as argument to thunk action
 
 ### Add Article Form:
 
