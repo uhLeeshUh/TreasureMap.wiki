@@ -1,4 +1,5 @@
-## **General:**
+## **Functional Component Hierarchy:**
+* Root
 * App
    * NavBar
       * SearchContainer
