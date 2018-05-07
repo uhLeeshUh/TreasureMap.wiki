@@ -1,4 +1,4 @@
-# **Functional Component Hierarchy:**
+# **Functional Component Hierarchy**
 * Root
    * App
       * NavBar
@@ -6,6 +6,12 @@
       * Footer
 
 # Wireframe Views
+
+## Home
+
+![homepage](docs/images/homepage.png)
+
+
 
 
 
