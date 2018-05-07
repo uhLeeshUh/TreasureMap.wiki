@@ -32,9 +32,9 @@
 * `/login` - sign in form
 * `/signup` - sign up form
 * `/all_destinations` - country & city index page
-* `/cities/:cityId` - city article index page
-* `/countries/:countryId` - country article index page
-* `/articles/:articleId` - article show page
+* `/cities/:id` - city article index page
+* `/countries/:id` - country article index page
+* `/articles/:id` - article show page
 * `/articles/new` - new article form
 * `/articles/:articleId/edit` - edit article form
 
