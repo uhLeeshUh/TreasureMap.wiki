@@ -50,7 +50,7 @@
 * Associated Redux State: `session`, `users`, & `errors.login`
 * Components:
    * `SignupUserContainer` & `SignupUser` or `LoginUserContainer` & `LoginUser` 
-      * `SessionForm`, reused for signup/login (`props`: generalized `action` dispatch thunk callback to either signup or login user)
+      * `SessionForm`, reused for signup/login (`props`: generalized `action` dispatch thunk callback to either signup or login user; local component `state`: `username` & `password`)
 
 ### Signup:
 ![signup](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signup.png)
