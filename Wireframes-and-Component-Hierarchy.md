@@ -111,6 +111,7 @@
       * `ArticleThumbnailItem`, reused from Country Show Page (`props`: `articles[:id]` from `cities[:id].article_ids`, `images[:id]` of first image in individual `articles[:id].image_ids` array for primary thumb image)
       * `GoogleMaps`, reused from Article Show Page (`props`: `lat` and `lng` keys from all articles in `cities[:id].article_ids`)
 
+
 ![city_show_page](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/city_show.png)
 
 
