@@ -2,7 +2,7 @@
 * Root
    * App
       * NavBar
-      * MainPage (Note: all components outside of NavBar and Footer rendered here)
+      * MainPage (**Note:** all components outside of NavBar and Footer rendered here)
       * Footer
 
 ## **Homepage:**
