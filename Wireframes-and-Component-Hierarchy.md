@@ -6,6 +6,7 @@
       * Footer
 
 # Wireframe Views
+**Note:** General notes are in blue text and React components are in purple
 
 ## Home
 * Frontend route: `/#/`
