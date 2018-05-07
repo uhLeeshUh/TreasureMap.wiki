@@ -8,8 +8,26 @@
 # Wireframe Views
 
 ## Home
+* Frontend route: `/#/`
 
-[homepage](docs/images/homepage.png)
+## NavBar: The Map
+
+## NavBar: Session Info
+
+## NavBar: Search
+
+## Login/Signup
+
+## Add/Edit Article
+
+## Destinations Show Page
+
+## Article Show Page
+
+## City Show Page
+
+## Country Show Page
+
 
 
 
