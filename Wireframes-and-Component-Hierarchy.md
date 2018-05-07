@@ -86,6 +86,7 @@
       * `CountriesIndex`, reused from Map Dropdown (`props`: `countries`, `cities`)
          * `CountriesIndexItem`, reused from Map Dropdown (`props`: `countries[:id]`)
             * `CitiesIndexItem`, reused from Map Dropdown (`props`: `cities[:id]`, pulled from `countries[:id].city_ids`)
+
 **Note:** only difference between `DestinationsContainer` here and `MapContainer` in Map Dropdown is that `DestinationsContainer` does not limit the number of `countries` and `cities` results passed to `Map` in `mapStateToProps`
 
 ![destinations_index](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/destinations_index.png)
@@ -101,7 +102,7 @@
 
 ## Country Show Page
 * Frontend Route: `/#/countries:id`
-* Associated Redux State: `countries`, `cities, `articles`, `images`
+* Associated Redux State: `countries`, `cities`, `articles`, `images`
 * Components:
    * `CountryDetailContainer` & `CountryDetail` (`props`: `countries[:id]` & count of articles in `countries[:id].city_ids` article_ids associations)
       * `ArticleThumbnailItem` (`props`: `articles[:id]` from associated articles in `countries[:id].city_ids`, `images[:id]` of first image in individual `articles[:id].image_ids` array for primary thumb image)
@@ -111,7 +112,7 @@
 
 ## City Show Page
 * Frontend Route: `/#/cities/:id`
-* Associated Redux State: `countries`, `cities, `articles`, `images`
+* Associated Redux State: `countries`, `cities`, `articles`, `images`
 * Components: 
    * `CityDetailContainer` & `CityDetail` (`props`: `cities[:id]` & `countries[cities[:id].country_id]`)
       * `ArticleThumbnailItem`, reused from Country Show Page (`props`: `articles[:id]` from `cities[:id].article_ids`, `images[:id]` of first image in individual `articles[:id].image_ids` array for primary thumb image)
