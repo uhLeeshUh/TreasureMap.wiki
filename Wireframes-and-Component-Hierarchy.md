@@ -82,9 +82,9 @@
 * Frontend Route: `/#/all_destinations`
 * Associated Redux State: `countries`, `cities`
 * Components:
-   * `DestinationsContainer` & `Destinations`
-      * `CountriesIndex` (`props`: `countries`, `cities`)
-         * `CountriesIndexItem` (`props`: `countries[:id]`)
+   * `DestinationsContainer` & `Map` (`Map` reused from Map Dropdown)
+      * `CountriesIndex`, reused from Map Dropdown (`props`: `countries`, `cities`)
+         * `CountriesIndexItem`, reused from Map Dropdown (`props`: `countries[:id]`)
             * `CitiesIndexItem`, reused from Map Dropdown (`props`: `cities[:id]`, pulled from `countries[:id].city_ids`)
 
 ![destinations_index](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/destinations_index.png)
