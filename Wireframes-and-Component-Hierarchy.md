@@ -5,7 +5,7 @@
       * MainPage 
       * Footer
 
-**Note:** NavBar and Footer appear on every page, while all routed components render in MainPage area
+**Note:** NavBar and Footer appear on every page, while all routed components render in MainPage
 
 # Wireframe Views
 **Note:** General notes are in blue text and React components are in purple
