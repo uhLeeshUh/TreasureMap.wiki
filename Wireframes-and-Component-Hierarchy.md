@@ -15,7 +15,14 @@
 ![Homepage](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/homepage.png)
 
 ## NavBar: The Map
-* 
+* Associated Redux State: `countries`, `cities`
+* Components: `MapContainer` + `Map`
+   * `MapIndex` (`props`: top 8 most popular `countries` by article count, top 24 `cities`, filtered by json view)
+      * `CountriesIndex` (`props`: `countries`)
+         * `CountriesIndexItem` (`props`: `countries[:id]`)
+      * `CitiesIndex` 
+         * `CitiesIndexItem`
+
 
 ## NavBar: Session Info
 
