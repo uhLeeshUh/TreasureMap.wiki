@@ -1,9 +1,13 @@
-## **Functional Component Hierarchy:**
+# **Functional Component Hierarchy:**
 * Root
    * App
       * NavBar
-      * MainPage (**Note:** all components outside of NavBar and Footer rendered here)
+      * MainPage (**Note:** all routed components render here)
       * Footer
+
+# Wireframe Views
+
+
 
 ## **Homepage:**
 * ArticleContainer
