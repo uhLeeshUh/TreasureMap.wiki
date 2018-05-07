@@ -17,8 +17,8 @@
 ## NavBar: Map Dropdown
 * Associated Redux State: `countries`, `cities`
 * Components: 
-   * `MapContainer` & `Map`
-      * `MapIndex` (`props`: `countries`, `cities` - number of results limited in mapStateToProps based off of associated article_id counts)
+   * `MapContainer` & `Map` (mapStateToProps limits mapped results based off of associated article_id counts)
+      * `MapIndex` (`props`: `countries`, `cities`)
          * `CountriesIndex` (`props`: `countries`, limit of 8 passed to `CountriesIndexItem`)
             * `CountriesIndexItem` (`props`: `countries[:id]`)
          * `CitiesIndex` (`props`: `cities`, limit of 24 passed to `CitiesIndexItem`)
