@@ -27,6 +27,9 @@
 * `GET /api/countries/:id` - return specific country info
 * `GET /api/countries` - return all country names to show on homepage in Atlas dropdown, limit 8
 
+### `images`
+* `POST /api/images/` - create a user uploaded image
+
 ## Frontend Routes
 * `/` - homepage
 * `/login` - sign in form
