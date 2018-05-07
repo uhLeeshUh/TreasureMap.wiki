@@ -47,10 +47,10 @@
 
 ## Signup/Login Forms
 * Frontend Routes: `/#/signup` or `/#/login`
-* Associated Redux State: `session`, `users`, & `errors.login`
+* Associated Redux State: `errors.login`
 * Components:
    * `SignupUserContainer` & `SignupUser` or `LoginUserContainer` & `LoginUser` 
-      * `SessionForm`, reused for signup/login (`props`: generalized `action` dispatch thunk callback to either signup or login user; local component `state`: `username` & `password`)
+      * `SessionForm`, reused for signup/login (`props`: generalized `action` dispatch thunk to either signup or login user; local component `state`: `username`, `password` & `image_url`)
 
 ### Signup:
 ![signup](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/signup.png)
