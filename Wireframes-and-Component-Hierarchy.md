@@ -18,7 +18,7 @@
 * Associated Redux State: `countries`, `cities`
 * Components: 
    * `MapContainer` & `Map`
-      * `MapIndex` (`props`: `countries`, `cities`)
+      * `MapIndex` (`props`: `countries`, `cities` - number of results limited in mapStateToProps based off of associated article_id counts)
          * `CountriesIndex` (`props`: `countries`, limit of 8 passed to `CountriesIndexItem`)
             * `CountriesIndexItem` (`props`: `countries[:id]`)
          * `CitiesIndex` (`props`: `cities`, limit of 24 passed to `CitiesIndexItem`)
