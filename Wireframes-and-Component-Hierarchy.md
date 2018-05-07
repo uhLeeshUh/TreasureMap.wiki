@@ -12,7 +12,7 @@
 
 ## Home
 * Frontend route: `/#/`
-![Homepage](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/homepage.png)
+![Homepage](https://github.com/AliciaUnderhill/TreasureMap/blob/master/docs/images/homepage_new.png)
 
 ## NavBar: Map Dropdown
 * Associated Redux State: `countries`, `cities`
