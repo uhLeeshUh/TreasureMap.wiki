@@ -36,5 +36,5 @@
 * `/countries/:id` - country article index page
 * `/articles/:id` - article show page
 * `/articles/new` - new article form
-* `/articles/:articleId/edit` - edit article form
+* `/articles/:id/edit` - edit article form
 
