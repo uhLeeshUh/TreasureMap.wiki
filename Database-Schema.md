@@ -20,7 +20,7 @@
 |column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| title | string | not null |
+| name | string | not null |
 | description | string | not null |
 | body | text | not null |
 | lat | float | not null |
