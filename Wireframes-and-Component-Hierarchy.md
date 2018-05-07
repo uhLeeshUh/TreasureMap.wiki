@@ -9,7 +9,7 @@
 
 ## Home
 
-![homepage](docs/images/homepage.png)
+[homepage](docs/images/homepage.png)
 
 
 
