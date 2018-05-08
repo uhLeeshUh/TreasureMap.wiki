@@ -119,7 +119,7 @@
     ArticleForm: ["Article headline cannot be blank"],
   },
   session: {
-    id: 57
+    id: 6
   }
 }
 
