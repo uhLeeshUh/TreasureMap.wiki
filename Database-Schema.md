@@ -64,12 +64,10 @@
 | id | integer | not null, primary key |
 | article_id | integer | not null, foreign key, indexed |
 | image_url | string | not null |
-| primary_image | boolean | not null, indexed with article_id|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on `article_id`
 * `article_id` points to `articles` table
-* index on `[:article_id, :primary_image]`
 
 ## `article_edits`
 
