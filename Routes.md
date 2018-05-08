@@ -8,7 +8,6 @@
 
 ### `users`
 * `POST /api/users` - sign up a new user
-* `GET /api/users/:id` - return user info to display article author username
 
 ### `articles`
 * `POST /api/articles` - create a new article
