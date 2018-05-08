@@ -15,7 +15,6 @@
 * `PATCH /api/articles/:id` - update an article
 * `DELETE /api/articles/:id` - destroy an article, available only to original author
 * `GET /api/articles/:article_id/images` - get all images associated with the country/city's articles
-* `GET /api/articles/:article_id/images/:image_id` - return primary image for article thumbnail (ie. primary_image: true, filtered by `/api/articles/images/show.json.jbuilder` view)
 
 ### `cities`
 * `GET /api/cities/:id` - return specific city info
