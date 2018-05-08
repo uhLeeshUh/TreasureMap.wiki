@@ -19,7 +19,7 @@
 
 ### `cities`
 * `GET /api/cities/:id` - return specific city info
-* `GET /api/cities/:city_id/articles` - return articles associated with a specific city
+* `GET /api/cities/:city_id/articles` - return articles associated with a specific city (?)
 * `GET /api/cities` - return all city names to show on homepage in Atlas dropdown, limit 24
 
 ### `countries`
