@@ -80,7 +80,7 @@
 | editor_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* index on `[:article_id, :user_id]`
-* index on `user_id`
+* index on `[:article_id, :editor_id]`
+* index on `editor_id`
 * `article_id` points to `articles` table
-* `user_id` points to `users` table
+* `editor_id` points to `users` table
