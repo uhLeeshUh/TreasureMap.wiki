@@ -77,7 +77,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | article_id | integer | not null, foreign key, indexed |
-| user_id | integer | not null, foreign key, indexed |
+| editor_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on `[:article_id, :user_id]`
