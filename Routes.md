@@ -31,7 +31,7 @@
 
 ## Frontend Routes
 * `/` - homepage
-* `/login` - sign in form
+* `/signin` - sign in form
 * `/signup` - sign up form
 * `/all_destinations` - country & city index page
 * `/cities/:id` - city article index page
