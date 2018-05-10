@@ -21,10 +21,12 @@
 * `GET /api/cities/:id` - return specific city info
 * `GET /api/cities/:city_id/articles` - return articles associated with a specific city (?)
 * `GET /api/cities` - return all city names to show on homepage in Atlas dropdown, limit 24
+* `POST /api/cities` - user can add a city to the site via new article form
 
 ### `countries`
 * `GET /api/countries/:id` - return specific country info
 * `GET /api/countries` - return all country names to show on homepage in Atlas dropdown, limit 8
+* `GET /api/countries` - user can add a country to the site via new article form
 
 ### `images`
 * `POST /api/images/` - add a user uploaded image
