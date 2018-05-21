@@ -2,7 +2,7 @@ Welcome to the TreasureMap wiki!
 
 # **TreasureMap Design Documents:**
 
-[TreasureMap live](not live yet)
+[TreasureMap live site](https://the-treasure-map.herokuapp.com/#/)
 
 * [MVP List](https://github.com/AliciaUnderhill/TreasureMap/wiki/MVP-List)
 * [Wireframes and Component Hierarchy](https://github.com/AliciaUnderhill/TreasureMap/wiki/Wireframes-and-Component-Hierarchy)
