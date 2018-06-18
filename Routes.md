@@ -15,7 +15,6 @@
 * `GET /api/articles/:id` - show a specific article
 * `PATCH /api/articles/:id` - update an article
 * `DELETE /api/articles/:id` - destroy an article, available only to original author
-* `GET /api/articles/:article_id/images` - get all images associated with the country/city's articles (?)
 
 ### `cities`
 * `GET /api/cities/:id` - return specific city info
