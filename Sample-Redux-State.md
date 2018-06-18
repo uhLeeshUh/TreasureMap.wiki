@@ -112,7 +112,8 @@
     }
   },
   ui: {
-    loading: true,
+    topCityIds: [],
+    topCountryIds: [],
   },
   errors: {
     login: ["Invalid login credentials"],
